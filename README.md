@@ -17,6 +17,7 @@
 <!-- ISSUES:START -->
 | 期号 | 日期 | 收录项目 | 链接 |
 | :--: | :--: | :--: | :-- |
+| 第 24 期 | 2026-11-30 | 15 个 | [阅读](https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_30/README.md) |
 | 第 23 期 | 2026-11-23 | 13 个 | [阅读](https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_23/README.md) |
 | 第 22 期 | 2026-11-16 | 11 个 | [阅读](https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_16/README.md) |
 | 第 21 期 | 2026-11-09 | 17 个 | [阅读](https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_09/README.md) |

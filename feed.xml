@@ -6,7 +6,14 @@
     <atom:link href="https://raw.githubusercontent.com/bosens-China/Weekly-trend/master/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每周自动抓取 GitHub Trending，用 LLM 整理成分类、带图的中文周刊。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:25:24 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:14:22 GMT</lastBuildDate>
+    <item>
+      <title>第 24 期 · 2026-11-30</title>
+      <link>https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_30/README.md</link>
+      <guid isPermaLink="true">https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_30/README.md</guid>
+      <pubDate>Tue, 01 Dec 2026 00:14:22 GMT</pubDate>
+      <description>本期收录 15 个项目</description>
+    </item>
     <item>
       <title>第 23 期 · 2026-11-23</title>
       <link>https://github.com/bosens-China/Weekly-trend/blob/master/reports/2026_11_23/README.md</link>
